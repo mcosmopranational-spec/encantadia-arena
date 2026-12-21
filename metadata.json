@@ -1,0 +1,6 @@
+{
+  "name": "RIFT ARENA",
+  "description": "3D dark fantasy arena combat featuring four armored champions, molten rune dais, combo combat, and Rift Execution finishers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
